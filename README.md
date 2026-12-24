@@ -1,4 +1,3 @@
-# 💫 About Me:
 ## Hi, I'm Niko Uusivuori 👋
 
 I'm a Software Developer, starting at Metropolia University of Applied Sciences in January 2027.
