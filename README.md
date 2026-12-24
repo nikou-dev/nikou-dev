@@ -2,9 +2,9 @@
 
 I'm a Software Developer, starting at Metropolia University of Applied Sciences in January 2027.
 
-🔭 I'm currently working on **mobile apps, desktop apps, full-stack websites** and other random projects
-🌱 I'm currently learning **Java**
-💬 Ask me about **app and web development**
+🔭 I'm currently working on **mobile apps, desktop apps, full-stack websites** and other random projects<br>
+🌱 I'm currently learning **Java**<br>
+💬 Ask me about **app and web development**<br>
 ⚡ Fun fact: I learn something new every day, and bugs make sure it happens past my bedtime
 
 # 🌐 Socials:
